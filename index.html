@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visa Apply in Canada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  
+  <meta property="og:description" content="Welcome To Visa Apply in Canada🇨🇦🇪🇹">
+<!-- Image (the picture in the preview) -->
+<meta property="og:image" content="https://i.postimg.cc/bNcBVkr1/IMG-20250827-204235-523.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<!-- URL (the link Telegram shows at top) -->
+<meta property="og:url" content="">
+
+<!-- Optional but recommended -->
+<meta property="og:type" content="website">
+  
+</head>
+<body>
+  <!-- Landing / Welcome -->
+  <section id="welcome" class="container center">
+    <div class="card welcome-card">
+      <div class="wave">👋</div>
+      <h1 class="welcome-title">Welcome!</h1>
+      <h2 class="welcome-sub">
+        <span class="flag">🇨🇦</span>
+        To Visa Apply in Canada
+        <span class="flag">🇨🇦</span>
+      </h2>
+      <button id="startBtn" class="btn-primary">Start</button>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section id="form-section" class="container hidden">
+    <form id="visaForm" class="card form-card" novalidate>
+      <h2 class="form-title">እንኳን ደህና መጡ ወደ Canada 🇨🇦 Visa Apply መመዝገቢያ ቅፅ</h2>
+
+      <!-- 1. Name -->
+      <div class="row">
+        <label class="label"><span class="num">1.</span> የመጀመሪያ ስም / <small>First Name</small></label>
+        <div class="grid-2">
+          <input type="text" name="firstName" placeholder="First Name" required>
+          <input type="text" name="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
+ <br><br>
+      <!-- 2. Email -->
+      <div class="row">
+        <label class="label"><span class="num">2.</span> ኢሜይል / <small>Email</small></label>
+        <input type="email" name="email" placeholder="example@email.com" required>
+      </div>
+ <br><br>
+      <!-- 3. Phone -->
+      <div class="row">
+        <label class="label"><span class="num">3.</span> ስልክ / <small>Phone</small></label>
+        <input type="tel" name="phone" placeholder="+251 9xx xxx xxx" required>
+      </div>
+ <br><br>
+      <!-- 4. Address -->
+      <div class="row">
+        <label class="label"><span class="num">4.</span> አድራሻ / <small>Address</small></label>
+        <input type="text" name="address" placeholder="City, Country" required>
+      </div>
+ <br><br>
+      <!-- 5. Statement -->
+      <div class="row">
+        <label class="label"><span class="num">5.</span> ራስዎን እና ጉዞዎን ይግለጹ / <small>Tell us about your trip</small></label>
+        <textarea name="statement" rows="6" placeholder="Briefly describe your purpose of travel, dates, and any details you'd like us to know."></textarea>
+      </div>
+ <br><br>
+      <!-- 6. Upload Documents -->
+      <div class="row">
+        <label class="label"><span class="num">6.</span> የሰነዶች ፋይሎች / <small>Documents (PDF/JPG/PNG)</small></label>
+        <div class="dropzone" data-for="docs">
+          <input id="docs" name="docs" type="file" multiple accept=".pdf,.jpg,.jpeg,.png">
+          <p>Drop files here or click to upload</p>
+        </div>
+      </div>
+ <br><br>
+      <!-- 7. Additional Files -->
+      <div class="row">
+        <label class="label"><span class="num">7.</span> ተጨማሪ ፋይሎች / <small>Additional files (optional)</small></label>
+        <div class="dropzone" data-for="extra">
+          <input id="extra" name="extra" type="file" multiple accept=".pdf,.jpg,.jpeg,.png">
+          <p>Drop files here or click to upload</p>
+        </div>
+      </div>
+ <br><br>
+      <!-- 8. Passport Photo -->
+      <div class="row">
+        <label class="label"><span class="num">8.</span> Passport ፎቶ</label>
+        <div class="dropzone" data-for="passport">
+          <input id="passport" name="passport" type="file" accept=".jpg,.jpeg,.png" required>
+          <p>Upload your passport photo</p>
+        </div>
+      </div>
+ <br><br>
+      <!-- 9. Signature Pad -->
+      <div class="row">
+        <label class="label"><span class="num">9.</span> ፊርማ / <small>Signature</small></label>
+        <canvas id="signaturePad" width="500" height="200" style="border:2px dashed #d1d5db; border-radius:12px; background:#fff; width:100%; max-width:100%;"></canvas>
+        <div class="actions" style="margin-top:8px; gap:8px;">
+          <button type="button" id="clearSig" class="btn-ghost">Clear</button>
+          <button type="button" id="saveSig" class="btn-primary">Save Signature</button>
+        </div>
+        <input type="hidden" name="signatureData" id="signatureData" required>
+      </div>
+      <br>
+      <h3>ll.የቅርብ ተጠሪ ወይም ተያዥ </h3><br>
+      <!-- 1. Name -->
+      <div class="row">
+        <label class="label"><span class="num">1.</span> የመጀመሪያ ስም / <small>First Name</small></label>
+        <div class="grid-2">
+          <input type="text" name="firstName" placeholder="First Name" required>
+          <input type="text" name="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
+ <br><br>
+      <!-- 2. Email -->
+      <div class="row">
+        <label class="label"><span class="num">2.</span> ክልል / <small>Region</small></label>
+        <input type="text" name="email" placeholder="" required>
+      </div>
+ <br><br>
+      <!-- 3. Phone -->
+      <div class="row">
+        <label class="label"><span class="num">3.</span>ወረዳ  / <small>woreda</small></label>
+        <input type="tel" name="phone" placeholder="" required>
+      </div>
+ <br><br>
+      <!-- 4. Address -->
+      <div class="row">
+        <label class="label"><span class="num">4.</span> አድራሻ / <small>Address</small></label>
+        <input type="text" name="address" placeholder="City, Country" required>
+      </div>
+ <br><br>
+       <!-- 9. Signature Pad -->
+      <!-- Signature 1 -->
+<div class="row">
+  <label class="label">
+    <span class="num">9.</span> የቅርብ ተጠሪ ወይም ተያዥ ፊርማ / <small>Signature </small>
+  </label>
+  <canvas id="signaturePad1" width="500" height="200" style="border:2px dashed #d1d5db; border-radius:12px; background:#fff; width:100%; max-width:100%;"></canvas>
+  <div class="actions" style="margin-top:8px; gap:8px;">
+    <button type="button" id="clearSig1" class="btn-ghost">Clear</button>
+    <button type="button" id="saveSig1" class="btn-primary">Save Signature</button>
+  </div>
+  <input type="hidden" id="signatureData1" name="signatureData1">
+</div>
+
+        <br>
+      <div class="actions">
+        <button type="button" id="backBtn" class="btn-ghost">← Back</button>
+        <br>
+<br>
+        <button type="submit" class="btn-primary">Submit</button>
+      </div>
+
+      
+    </form>
+  </section>
+ <br><br>
+  <!-- Success Section -->
+  <section id="success" class="container hidden center">
+    <div class="card success-card">
+      <h2>✅ እንኳን ደስ አሎት ምዝገባዎ አልቋል/ Submitted!</h2>
+      
+      <button id="fillAgain" class="btn-primary">Fill Again</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
